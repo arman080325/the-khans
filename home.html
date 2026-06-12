@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>The Khans' — Home</title>
+
+  <link rel="icon" type="image/x-icon" href="assets/icons/favicon.ico" />
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
+
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/home.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════
+       NAVIGATION
+  ══════════════════════════════════════ -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="navbar-logo">
+      <svg width="36" height="36" viewBox="0 0 140 140" fill="none"
+           aria-hidden="true">
+        <rect width="140" height="140" rx="28" fill="#244D3A"/>
+        <g transform="translate(70,58)">
+          <polygon
+            points="0,-26 6.5,-8.5 24,-8.5 10.5,2.5 15.5,20 0,10 -15.5,20
+                    -10.5,2.5 -24,-8.5 -6.5,-8.5"
+            fill="#C9973A"/>
+        </g>
+        <circle cx="70" cy="58" r="8"  fill="#1B4332"/>
+        <circle cx="70" cy="58" r="5"  fill="#C9973A"/>
+        <circle cx="70" cy="58" r="2"  fill="#F0E0A0"/>
+        <circle cx="70" cy="70" r="67" fill="none"
+                stroke="#C9973A" stroke-width="0.4" opacity="0.2"/>
+      </svg>
+      <span class="navbar-brand">The Khans<span>'</span></span>
+    </div>
+
+    <ul class="navbar-links" id="nav-links" role="list">
+      <li><a href="home.html" class="active" aria-current="page">Home</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+    </ul>
+
+    <button class="navbar-toggle" id="nav-toggle"
+            aria-label="Toggle navigation" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+
+  <!-- ══════════════════════════════════════
+       GREETING HERO
+  ══════════════════════════════════════ -->
+  <section class="greeting-section" aria-label="Personalised greeting">
+    <div class="greeting-inner">
+
+      <p class="greeting-eyebrow">Welcome back to</p>
+
+      <h1 class="greeting-text" id="greeting-text">
+        <!-- Filled by home.js -->
+        Good evening.
+      </h1>
+
+      <div class="greeting-ornament" aria-hidden="true">
+        <div class="line"></div>
+        <div class="diamond"></div>
+        <div class="diamond"></div>
+        <div class="diamond"></div>
+        <div class="line"></div>
+      </div>
+
+      <p class="greeting-sub">
+        Every memory, every face, every story —<br>
+        gathered here, just for us.
+      </p>
+
+    </div>
+
+    <div class="scroll-hint" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════
+       FAMILY TREE SECTION
+  ══════════════════════════════════════ -->
+  <section class="section tree-section" aria-label="Family tree">
+    <div class="section-header">
+      <span class="section-eyebrow">Our Roots</span>
+      <h2 class="section-title">The Khan Family Tree</h2>
+      <div class="section-ornament" aria-hidden="true">
+        <div class="line"></div>
+        <div class="diamond"></div>
+        <div class="diamond"></div>
+        <div class="diamond"></div>
+        <div class="line"></div>
+      </div>
+    </div>
+
+    <!-- SVG canvas -->
+    <div class="tree-canvas-wrap">
+      <div id="tree-container"></div>
+    </div>
+
+    <!-- Controls -->
+    <div class="tree-controls" role="group" aria-label="Tree zoom controls">
+      <button class="tree-btn" id="tree-zoom-in"  aria-label="Zoom in">
+        + Zoom In
+      </button>
+      <button class="tree-btn" id="tree-reset"    aria-label="Reset zoom">
+        Reset
+      </button>
+      <button class="tree-btn" id="tree-zoom-out" aria-label="Zoom out">
+        − Zoom Out
+      </button>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════
+       RECENT PHOTOS STRIP
+  ══════════════════════════════════════ -->
+  <section class="photos-strip-section" aria-label="Recent family photos">
+    <div class="section-header">
+      <span class="section-eyebrow">Recent Memories</span>
+      <h2 class="section-title" style="color:var(--gold-pale);">
+        Captured Moments
+      </h2>
+      <div class="section-ornament" aria-hidden="true">
+        <div class="line"></div>
+        <div class="diamond"></div>
+        <div class="diamond"></div>
+        <div class="diamond"></div>
+        <div class="line"></div>
+      </div>
+    </div>
+
+    <div class="photos-strip" id="photos-strip" role="list">
+      <!-- Filled by home.js from photos.json -->
+    </div>
+
+    <div class="strip-gallery-link">
+      <a href="gallery.html" class="btn-gallery" aria-label="View full gallery">
+        View Full Gallery
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+             stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M5 12h14M12 5l7 7-7 7"/>
+        </svg>
+      </a>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-ornament" aria-hidden="true">
+      <div class="line"></div>
+      <div class="diamond"></div>
+      <div class="diamond"></div>
+      <div class="diamond"></div>
+      <div class="line"></div>
+    </div>
+    <p class="footer-brand">The Khans'</p>
+    <p class="footer-copy">
+      Our private family space &mdash; with love
+    </p>
+  </footer>
+
+
+  <!-- ══════════════════════════════════════
+       POPUP CARD (family tree hover)
+  ══════════════════════════════════════ -->
+  <div class="tree-popup" id="tree-popup" role="tooltip" aria-live="polite">
+    <img class="tree-popup-photo" src="" alt="" />
+    <div class="tree-popup-name"></div>
+    <div class="tree-popup-relation"></div>
+    <div class="tree-popup-meta"></div>
+  </div>
+
+
+  <!-- Scripts — order matters -->
+  <script src="js/utils.js"></script>
+  <script src="js/familyTree.js"></script>
+  <script src="js/home.js"></script>
+
+</body>
+</html>

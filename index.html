@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>The Khans'</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="assets/icons/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png" />
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
+
+  <!-- Stylesheets — order matters -->
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/welcome.css" />
+
+  <!-- Preload the family cover photo so it's ready when loader finishes -->
+  <link rel="preload" as="image" href="photos/display/family-cover.jpg" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════
+       LOADING SCREEN
+       Shows for 4-5 seconds then fades out
+  ══════════════════════════════════════ -->
+  <div id="loading-screen" role="status" aria-label="Loading The Khans' website">
+
+    <div class="loader-logo-wrap">
+
+      <!-- Logo SVG inline — royal green bg, gold 8-point star -->
+      <svg class="loader-logo-wrap" width="90" height="90" viewBox="0 0 140 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect width="140" height="140" rx="32" fill="#244D3A"/>
+        <g transform="translate(70,70)" opacity="0.1">
+          <polygon points="0,-50 7.5,-20 50,-20 18,8 29,46 0,24 -29,46 -18,8 -50,-20 -7.5,-20" fill="#C9973A"/>
+        </g>
+        <g transform="translate(70,58)">
+          <polygon points="0,-26 6.5,-8.5 24,-8.5 10.5,2.5 15.5,20 0,10 -15.5,20 -10.5,2.5 -24,-8.5 -6.5,-8.5" fill="#C9973A"/>
+          <polygon points="0,-26 6.5,-8.5 24,-8.5 10.5,2.5 15.5,20 0,10 -15.5,20 -10.5,2.5 -24,-8.5 -6.5,-8.5" fill="none" stroke="#E8D08A" stroke-width="1"/>
+        </g>
+        <circle cx="70" cy="58" r="8" fill="#1B4332"/>
+        <circle cx="70" cy="58" r="5" fill="#C9973A"/>
+        <circle cx="70" cy="58" r="2" fill="#F0E0A0"/>
+        <path d="M36,96 Q70,85 104,96" stroke="#C9973A" stroke-width="0.9" fill="none" opacity="0.5"/>
+        <text x="70" y="115" text-anchor="middle" font-family="Georgia,serif" font-size="10" fill="#C9973A" letter-spacing="2.5" opacity="0.85">THE KHANS'</text>
+        <circle cx="70" cy="70" r="67" fill="none" stroke="#C9973A" stroke-width="0.4" opacity="0.2"/>
+      </svg>
+
+      <div class="loader-brand">The Khans<span>'</span></div>
+
+      <div class="loader-ornament">
+        <div class="line"></div>
+        <div class="diamond"></div>
+        <div class="diamond"></div>
+        <div class="diamond"></div>
+        <div class="line"></div>
+      </div>
+
+      <div class="loader-tagline">our private family space</div>
+    </div>
+
+    <!-- Progress bar -->
+    <div class="loader-progress-wrap" aria-hidden="true">
+      <div class="loader-progress-track">
+        <div class="loader-progress-fill" id="progress-fill"></div>
+      </div>
+      <div class="loader-percent" id="progress-percent">0%</div>
+    </div>
+
+    <!-- Pulse dots -->
+    <div class="loader-dots" aria-hidden="true">
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+  </div>
+
+  <!-- ══════════════════════════════════════
+       WELCOME SCREEN
+       Hidden until loader finishes
+  ══════════════════════════════════════ -->
+  <div id="welcome-screen" aria-label="Welcome to The Khans'">
+
+    <!-- Family photo background -->
+    <div class="welcome-bg" role="img" aria-label="The Khan family"></div>
+
+    <!-- Frosted glass card -->
+    <div class="welcome-card">
+
+      <!-- Logo -->
+      <svg class="welcome-logo" viewBox="0 0 140 140" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect width="140" height="140" rx="32" fill="#244D3A"/>
+        <g transform="translate(70,58)">
+          <polygon points="0,-26 6.5,-8.5 24,-8.5 10.5,2.5 15.5,20 0,10 -15.5,20 -10.5,2.5 -24,-8.5 -6.5,-8.5" fill="#C9973A"/>
+          <polygon points="0,-26 6.5,-8.5 24,-8.5 10.5,2.5 15.5,20 0,10 -15.5,20 -10.5,2.5 -24,-8.5 -6.5,-8.5" fill="none" stroke="#E8D08A" stroke-width="1"/>
+        </g>
+        <circle cx="70" cy="58" r="8" fill="#1B4332"/>
+        <circle cx="70" cy="58" r="5" fill="#C9973A"/>
+        <circle cx="70" cy="58" r="2" fill="#F0E0A0"/>
+        <circle cx="70" cy="70" r="67" fill="none" stroke="#C9973A" stroke-width="0.4" opacity="0.2"/>
+      </svg>
+
+      <!-- Title -->
+      <h1 class="welcome-title">The Khans<span>'</span></h1>
+
+      <!-- Ornament -->
+      <div class="welcome-ornament" aria-hidden="true">
+        <div class="line"></div>
+        <div class="diamond"></div>
+        <div class="diamond"></div>
+        <div class="diamond"></div>
+        <div class="line"></div>
+      </div>
+
+      <!-- Subtitle -->
+      <p class="welcome-subtitle">our private family space</p>
+
+      <!-- Input label -->
+      <label class="welcome-label" for="visitor-name">
+        Enter your name to continue
+      </label>
+
+      <!-- Input -->
+      <div class="welcome-input-wrap">
+        <input
+          type="text"
+          id="visitor-name"
+          class="welcome-input"
+          placeholder="Your name"
+          maxlength="40"
+          autocomplete="given-name"
+          autocapitalize="words"
+          spellcheck="false"
+        />
+      </div>
+
+      <!-- Error message -->
+      <p class="welcome-error" id="name-error" role="alert">
+        Please enter your name to continue
+      </p>
+
+      <!-- Enter button -->
+      <button class="welcome-btn" id="enter-btn" type="button">
+        Enter The Khans' Space
+      </button>
+
+      <!-- Privacy note -->
+      <p class="welcome-privacy">
+        Your name is only stored in your browser &mdash; never sent anywhere
+      </p>
+
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/utils.js"></script>
+  <script src="js/welcome.js"></script>
+
+</body>
+</html>

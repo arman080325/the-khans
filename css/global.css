@@ -1,0 +1,107 @@
+/* ============================================
+   THE KHANS' — GLOBAL STYLES
+   Foundation: variables, fonts, reset, base
+   ============================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Cinzel:wght@400;500;600&family=Raleway:wght@300;400;500;600;700&display=swap');
+
+/* ── CSS Variables ── */
+:root {
+  --green-deep:     #1B4332;
+  --green-royal:    #2D6A4F;
+  --green-mid:      #40916C;
+  --green-light:    #D8F3DC;
+  --green-mist:     #F0F7F2;
+
+  --gold:           #C9973A;
+  --gold-pale:      #E8D08A;
+  --gold-dark:      #A67C2A;
+
+  --parchment:      #F7F3EC;
+  --parchment-dark: #EDE8DF;
+
+  --text-primary:   #1A2E1F;
+  --text-secondary: #4A6741;
+  --text-muted:     #7A9E82;
+  --white:          #FFFFFF;
+
+  --font-display:   'Cormorant Garamond', Georgia, serif;
+  --font-label:     'Cinzel', 'Times New Roman', serif;
+  --font-body:      'Raleway', 'Helvetica Neue', sans-serif;
+
+  --radius-sm:      8px;
+  --radius-md:      14px;
+  --radius-lg:      22px;
+  --radius-xl:      32px;
+
+  --shadow-soft:    0 4px 24px rgba(27, 67, 50, 0.12);
+  --shadow-strong:  0 8px 48px rgba(27, 67, 50, 0.25);
+  --shadow-gold:    0 0 32px rgba(201, 151, 58, 0.2);
+
+  --transition:     all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: all 0.65s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ── Reset ── */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-body);
+  font-weight: 400;
+  color: var(--text-primary);
+  background-color: var(--green-deep);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: var(--font-body);
+}
+
+input {
+  font-family: var(--font-body);
+  outline: none;
+  border: none;
+}
+
+/* ── Typography Base ── */
+.font-display  { font-family: var(--font-display); }
+.font-label    { font-family: var(--font-label); }
+.font-body     { font-family: var(--font-body); }
+
+/* ── Utility Classes ── */
+.text-gold     { color: var(--gold); }
+.text-green    { color: var(--green-deep); }
+.text-muted    { color: var(--text-muted); }
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
